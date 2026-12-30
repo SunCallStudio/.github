@@ -25,4 +25,11 @@
 </picture></a>
 </p>
 
-有想用的小工具？ [投个点子 ↗](https://github.com/Jonni-java/Jonni-java/issues/new?template=idea.yml) · [@Jonni-java](https://github.com/Jonni-java)
+<p>
+  有想用的小工具？
+  <a href="https://github.com/Jonni-java/Jonni-java/issues/new?template=idea.yml"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jonni-java/Jonni-java/main/assets/ideas/idea-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Jonni-java/Jonni-java/main/assets/ideas/idea-light.svg">
+    <img src="https://raw.githubusercontent.com/Jonni-java/Jonni-java/main/assets/ideas/idea-light.svg" alt="投个点子 ↗" align="middle">
+  </picture></a> ·&nbsp;<a href="https://github.com/Jonni-java">@Jonni-java</a>
+</p>
