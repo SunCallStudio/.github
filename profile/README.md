@@ -31,5 +31,5 @@
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jonni-java/Jonni-java/main/assets/ideas/idea-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Jonni-java/Jonni-java/main/assets/ideas/idea-light.svg">
     <img src="https://raw.githubusercontent.com/Jonni-java/Jonni-java/main/assets/ideas/idea-light.svg" alt="投个点子 ↗" align="middle">
-  </picture></a> ·&nbsp;<a href="https://github.com/Jonni-java">@Jonni-java</a>
+  </picture></a> ·&nbsp;<a href="https://github.com/Jonni-java" aria-label="@Jonni-java">@Jonni&NoBreak;-&NoBreak;java</a>
 </p>
